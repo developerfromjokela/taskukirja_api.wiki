@@ -1,5 +1,3 @@
-## Add a book to the favorites list
-
 This request will add a book to the favorites list. Use *PUT* as a request type.
 (See favorite_books_request.md on how to get the list)
 
