@@ -7,7 +7,7 @@ Taskukirja is a Android application for Finnish libraries for easy access to its
 There are several "Clone apps", in some cases identical apps of Taskukirja app. 
 They have different API Server.
 
-Taskukirja app: https://taskukirja.enisoft.fi/prd
+Taskukirja app: https://taskukirjasto.enisoft.fi/prd
 KirjastoON app: https://aurora-kerava.enisoft.fi/prd
 
 ## Documentation
