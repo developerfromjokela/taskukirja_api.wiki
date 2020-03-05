@@ -11,6 +11,7 @@ Taskukirja app: https://taskukirjasto.enisoft.fi/prd
 KirjastoON app: https://aurora-kerava.enisoft.fi/prd
 
 The API requests can be revealed at: [https://aurora-kerava.enisoft.fi/prd/Help](https://aurora-kerava.enisoft.fi/prd/Help)
+If the API root gets removed, it's still available on the Web Archive: [Web Archive](https://web.archive.org/web/20200305133103/https://aurora-kerava.enisoft.fi/prd/)
 
 ## Documentation
 - Login Request ([login_request.md](https://github.com/developerfromjokela/taskukirja_api/blob/master/login_request.md))
