@@ -1,2 +1,10 @@
 * Favorite books list
-* * test
+  * [List](https://github.com/developerfromjokela/taskukirja_api/wiki/Favorite-books-list)
+  * [Add](https://github.com/developerfromjokela/taskukirja_api/wiki/Add-a-book-to-the-favorites-list)
+  * [Delete](https://github.com/developerfromjokela/taskukirja_api/wiki/Delete-a-favorite-book-from-the-favorites-list)
+* [Books on hold](https://github.com/developerfromjokela/taskukirja_api/wiki/Books-on-hold)
+* [Contact information](https://github.com/developerfromjokela/taskukirja_api/wiki/Contact-information)
+* [Loans](https://github.com/developerfromjokela/taskukirja_api/wiki/Loans)
+* [Login](https://github.com/developerfromjokela/taskukirja_api/wiki/Login-Request)
+* [Pickup locations](https://github.com/developerfromjokela/taskukirja_api/wiki/Pickup-locations)
+* [Search](https://github.com/developerfromjokela/taskukirja_api/wiki/Search-books-and-holdable-materials)
