@@ -1,1 +1,1 @@
-Documentations
+Contact information
