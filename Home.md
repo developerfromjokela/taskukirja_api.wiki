@@ -10,7 +10,7 @@ They have different API Server.
 Taskukirja app: https://taskukirjasto.enisoft.fi/prd
 KirjastoON app: https://aurora-kerava.enisoft.fi/prd
 
-The API can be revealed at: [https://aurora-kerava.enisoft.fi/prd/Help](https://aurora-kerava.enisoft.fi/prd/Help)
+The API requests can be revealed at: [https://aurora-kerava.enisoft.fi/prd/Help](https://aurora-kerava.enisoft.fi/prd/Help)
 
 ## Documentation
 - Login Request ([login_request.md](https://github.com/developerfromjokela/taskukirja_api/blob/master/login_request.md))
