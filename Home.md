@@ -36,6 +36,8 @@ The API class contains in package `PocketLibraryClientCommon.WebClients.RestClie
 ## I don't hold any responsibility on what are you doing with this discovery.
 If you do something bad and harmful using my documentation, you're responsible for it, I don't hold any liability.
 
+In another words, if Enisoft caught you using their "awesome" API and you go to jail, it's your fault.
+
 Note: this API's maintainer can change something and my documentation will be outdated
 
 
