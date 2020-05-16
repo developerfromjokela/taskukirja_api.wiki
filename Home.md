@@ -1,7 +1,7 @@
 Reverse-Engineered Taskukirja API Documentation
 
 #### What is Taskukirja? Never heard about
-Taskukirja is a Android application for Finnish libraries for easy access to its services on mobile.
+Taskukirja is a Android application for Finnish libraries for "easy access to its services on mobile" (this is not true the experience is horrible).
 
 #### One extra info about Taskukirja, pay attention!
 There are several "Clone apps", in some cases identical apps of Taskukirja app. 
