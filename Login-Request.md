@@ -15,7 +15,8 @@ Remember to URL Encode every parameter's value!
 - `apikey`: Find this value in `api_key` file
  #### Responses:
 Example response:
-`{
+```
+{
     "Name": "Example user",
     "Token": "{{your_token}}",
     "DeviceId": "{{device_token}}",
@@ -23,15 +24,20 @@ Example response:
     "Status": 1,
     "Message": "",
     "ErrorMessage": "",
-    "Copyright": "Copyright (c) 2016-2018 Enisoft Ltd. This interface is for Enisoft's apps' private use only and other use is prohibited."
-}`
+    "Copyright": "Copyright (c) 2016-2018 Enisoft Ltd. This interface is for Enisoft's apps' private use only and other use is prohibited. (ofc we don't care f*ck u Enisoft)"
+}
+```
 
 Error response:
-`{
+```
+{
     "Message": "Random error message ;-)"
-}`
+}
+```
 
 There is small possibility, that the ErrorMessage can be included instead of `Message`, so be prepared for this error response:
-`{
+```
+{
     "ErrorMessage": "Random error message ;-)"
-}`
+}
+```
