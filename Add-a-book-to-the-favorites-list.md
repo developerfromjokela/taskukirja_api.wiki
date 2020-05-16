@@ -17,11 +17,11 @@ Remember to URL Encode every parameter's value!
 
 #### Response
 
-`
+```
 {
     "Status": 1,
     "Message": "Suosikki lisätty.",
     "ErrorMessage": "Suosikki lisätty.",
-    "Copyright": "Copyright (c) 2016-2018 Enisoft Ltd. This interface is for Enisoft's apps' private use only and other use is prohibited."
+    "Copyright": "Copyright (c) 2016-2018 Enisoft Ltd. This interface is for Enisoft's apps' private use only and other use is prohibited. (ofc we don't care f*ck u Enisoft)"
 }
-`
+```
