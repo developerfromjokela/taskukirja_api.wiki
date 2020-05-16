@@ -14,7 +14,7 @@ Remember to URL Encode every parameter's value!
 - `language` Required in this request, should be be `en`, `fi`, `sv` or `ru` 
 #### Response
 
-`
+```
 {
     "Language": "fi",
     "Libraries": [
@@ -79,5 +79,6 @@ Remember to URL Encode every parameter's value!
     "Status": 1,
     "Message": null,
     "ErrorMessage": null,
-    "Copyright": "Copyright (c) 2016-2018 Enisoft Ltd. This interface is for Enisoft's apps' private use only and other use is prohibited."
-}`
+    "Copyright": "Copyright (c) 2016-2018 Enisoft Ltd. This interface is for Enisoft's apps' private use only and other use is prohibited. (ofc we don't care f*ck u Enisoft)"
+}
+```
